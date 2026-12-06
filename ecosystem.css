@@ -664,3 +664,14 @@
 .join-embed iframe{display:block;width:100%;height:320px;border:0;background:#fff}
 .keep-join p{margin:0 0 10px}
 .keep-join small{display:block;margin-top:8px}
+/* Sparkle "Find a job" button */
+.qs-row a.sparkle-btn{position:relative;overflow:visible;color:#fff;border:0;background:linear-gradient(110deg,var(--green) 0%,#2f8f5e 40%,#f3d36b 50%,#2f8f5e 60%,var(--green) 100%);background-size:250% 100%;animation:spk-shine 2.8s linear infinite,spk-glow 2s ease-in-out infinite;box-shadow:0 0 0 3px #f3d36b55,0 6px 18px #1f7a4a55}
+.qs-row a.sparkle-btn:hover{color:#fff;transform:translateY(-2px) scale(1.04)}
+.sparkle-btn .spk{position:absolute;color:#f3d36b;font-size:.9rem;pointer-events:none;animation:spk-twinkle 1.8s ease-in-out infinite;text-shadow:0 0 6px #fff8}
+.sparkle-btn .s1{top:-9px;left:6px}
+.sparkle-btn .s2{top:-7px;right:4px;font-size:.7rem;animation-delay:.6s}
+.sparkle-btn .s3{bottom:-9px;right:30%;font-size:.75rem;animation-delay:1.2s}
+@keyframes spk-shine{0%{background-position:100% 0}100%{background-position:-150% 0}}
+@keyframes spk-glow{0%,100%{box-shadow:0 0 0 3px #f3d36b55,0 6px 18px #1f7a4a55}50%{box-shadow:0 0 0 6px #f3d36b33,0 8px 26px #1f7a4a88}}
+@keyframes spk-twinkle{0%,100%{opacity:0;transform:scale(.4) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(45deg)}}
+@media (prefers-reduced-motion:reduce){.qs-row a.sparkle-btn,.sparkle-btn .spk{animation:none}.sparkle-btn .spk{opacity:1}}

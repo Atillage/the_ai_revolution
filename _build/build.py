@@ -98,7 +98,7 @@ home_body = f'''<section class="eco-hero"><img src="images/hero.webp" alt=""><di
 <p class="lead">A plan and a toolkit for working people who'd rather shape what's coming than wait for it.</p>
 <div class="accent-rule"></div>
 <p class="hint">Start with the AI Readiness Score. It takes about 2 minutes, and no email or sign-up is required.</p>
-<div class="quick-start"><span>Or go straight to what you need:</span><div class="qs-row"><a href="jobs.html">Find a job</a><a href="work.html#job-check">Check my job</a><a href="finance.html#fin-calc">Protect my money</a><a href="understanding-ai.html#try-it">Learn AI basics</a></div></div>
+<div class="quick-start"><span>Or go straight to what you need:</span><div class="qs-row"><a class="sparkle-btn" href="jobs.html"><span class="spk s1" aria-hidden="true">✦</span><span class="spk s2" aria-hidden="true">✦</span><span class="spk s3" aria-hidden="true">✦</span>Find a job →</a><a href="work.html#job-check">Check my job</a><a href="finance.html#fin-calc">Protect my money</a><a href="understanding-ai.html#try-it">Learn AI basics</a></div></div>
 </div>
 <div class="score-card" id="score" aria-live="polite"><div id="score-card"><noscript><p>The Readiness Score needs JavaScript turned on in your browser.</p></noscript></div></div>
 </div></section>
